@@ -24,9 +24,9 @@ return new class extends Migration {
      * Reverse the migrations.
      */
     public function down(): void
-    {
-        Schema::table('users', function (Blueprint $table) {
-            $table->dropColumn(['role','is_active']);
-        });
-    }
-};
+        {
+            Schema::table('users', function (Blueprint $table) {
+                $table->dropColumn(['role','is_active']);
+            });
+        }
+    };
